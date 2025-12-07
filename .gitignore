@@ -1,0 +1,57 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs and temp
+logs/
+*.log
+tmp/
+temp/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+coverage/
+htmlcov/
+
+# Model and large binary files
+models/
+embeddings/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Caches
+.cache/
+.cache/huggingface/
+transformers_cache/
+huggingface_hub/
+
+# dotenv
+.env
+.env.*
+

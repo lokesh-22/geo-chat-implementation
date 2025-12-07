@@ -1,0 +1,14 @@
+transformers>=4.0.0
+# For CPU-only install on many platforms this will work; for CUDA-enabled installs
+# prefer installing torch from the official PyTorch instructions so you get
+# the correct CUDA build for your machine. Example CPU install command is in README.
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+Pillow>=9.0.0
+numpy>=1.21
+tqdm>=4.60
+
+# Optional: if your adapter is saved with safetensors format or you prefer it,
+# install safetensors. Not required for typical `.pt` files created with torch.save.
+safetensors>=0.3.0
